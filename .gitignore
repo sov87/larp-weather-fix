@@ -1,0 +1,24 @@
+# Build artifacts
+*.obj
+*.o
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.log
+*.zip
+
+# Third-party fetched dependencies (fetched via addon/fetch_deps.py)
+addon/include/
+addon/third_party/
+
+# Never commit ReShade runtime binaries or user configs
+dxgi.dll
+d3d12.dll
+ReShade.ini
+ReShadePreset.ini
+ReShade.log
+larp-weather-fix.log
+
+# Rust build artifacts
+target/
